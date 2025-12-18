@@ -14,7 +14,7 @@ function Interprete() {
       esNota10: pelicula.nota === 10, 
     }))
   );
-
+  
   const [searchTerm, setSearchTerm] = useState(""); // Declaro el estádo que se va a guardar
 
   const filteredActores = useMemo(() => {

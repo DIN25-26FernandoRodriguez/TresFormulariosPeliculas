@@ -10,6 +10,10 @@ import Admin from "./pages/Admin";
 import DetallePelicula from "./pages/DetallePelicula.jsx"
 import DetalleInterprete from "./pages/DetalleInterprete.jsx"
 import ValidacionDoble from "./pages/ValidacionDoble.jsx"
+import FormularioControlado from "./pages/FormularioControlado.jsx"
+import FormularioInterprete from "./pages/FormularioInterprete.jsx"
+import FormularioNoControlado from "./pages/FormularioNoControlado.jsx"
+
 function App() {
   return (
     <>
@@ -26,6 +30,9 @@ function App() {
         <Route path="/admin" element={<Admin />} />
         <Route path="/formularios" element={<Formulario/>} />
         <Route path="/validaciondoble" element={<ValidacionDoble/>} />
+        <Route path="/formularioControlado" element={<FormularioControlado/>}/>
+        <Route path="/formularioNoControlado" element={<FormularioNoControlado/>}/>
+        <Route path="/formularioInterprete" element={<FormularioInterprete/>}/>
         </Routes>
       </Contenedor>
 

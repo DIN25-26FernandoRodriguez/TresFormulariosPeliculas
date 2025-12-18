@@ -49,6 +49,7 @@ function ValidacionDoble() {
         console.log("Datos válidos. Enviando...");
     }
 
+
     return (
         <div className="flex justify-center items-center min-h-screen bg-[var(--colorNavBar)] p-4">
             <form
@@ -140,8 +141,6 @@ function ValidacionDoble() {
                         <option value="trash">Trash</option>
                     </select>
                 </div>
-
-
                 <div className="mb-4">
                     <label
                         htmlFor="localizacion"
